@@ -20,7 +20,7 @@ export interface SocialLink {
 
 export const profile = {
   name: "Théo Modicom",
-  role: "Développeur",
+  rôle: "Développeur",
   tagline:
     "Je construis des interfaces rapides, accessibles et soignées, du prototype à la mise en production.",
   bio: [
@@ -42,15 +42,32 @@ export const socials: SocialLink[] = [
   { label: "CV (PDF)", url: cvUrl },
 ];
 
-export const stack: string[] = [
-  "TypeScript",
-  "React",
-  "Node.js",
-  "Tailwind CSS",
-  "PostgreSQL",
-  "Vite",
-  "Git",
-  "Figma",
+import {
+  siTypescript,
+  siReact,
+  siNodedotjs,
+  siTailwindcss,
+  siPostgresql,
+  siVite,
+  siGit,
+  siFigma,
+  type SimpleIcon,
+} from "simple-icons";
+
+export type Tech = {
+  name: string;
+  icon: SimpleIcon;
+};
+
+export const stack: Tech[] = [
+  { name: "TypeScript", icon: siTypescript },
+  { name: "React", icon: siReact },
+  { name: "Node.js", icon: siNodedotjs },
+  { name: "Tailwind CSS", icon: siTailwindcss },
+  { name: "PostgreSQL", icon: siPostgresql },
+  { name: "Vite", icon: siVite },
+  { name: "Git", icon: siGit },
+  { name: "Figma", icon: siFigma },
 ];
 
 export const projects: Project[] = [

@@ -7,8 +7,6 @@ const nav = [
   ["#contact", "Contact"],
 ];
 
-const initials = (name: string) => name.split(" ").map((w) => w[0]).join("").toUpperCase();
-
 export function renderHeader() {
   const links = nav
     .map(([href, label]) => `<a href="${href}" class="text-sm text-muted transition-colors hover:text-paper">${label}</a>`)
@@ -17,8 +15,8 @@ export function renderHeader() {
   return `
     <header class="sticky top-0 z-40 border-b border-wire/60 bg-ink/90 backdrop-blur">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <a href="#" class="font-mono text-sm text-paper">
-          <span class="text-signal">~/</span>${initials(profile.name)}
+        <a href="#" class="flex items-center" aria-label="${profile.name}">
+          <img src="/icon.png" alt="${profile.name}" class="-my-3.5 h-16 w-16 object-contain" />
         </a>
 
         <nav class="hidden items-center gap-8 md:flex">
