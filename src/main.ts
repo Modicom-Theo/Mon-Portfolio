@@ -4,7 +4,7 @@ import { renderHero } from "./components/hero";
 import { renderAbout } from "./components/about";
 import { renderStack } from "./components/stack";
 import { renderProjects } from "./components/projects";
-import { renderContact } from "./components/contact";
+import { renderContact, initContactForm } from "./components/contact";
 import { renderFooter } from "./components/footer";
 import { initInteractions } from "./utils/interactions";
 import { initWater } from "./utils/water";
@@ -27,4 +27,5 @@ if (app) {
   initInteractions();
   initWater();
   initReveal();
+  initContactForm();
 }

@@ -16,7 +16,7 @@ export function renderHeader() {
     <header class="sticky top-0 z-40 border-b border-wire/60 bg-ink/90 backdrop-blur">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="#" class="flex items-center" aria-label="${profile.name}">
-          <img src="/icon.png" alt="${profile.name}" class="-my-3.5 h-16 w-16 object-contain" />
+          <img src="/icon.svg" alt="${profile.name}" class="-my-3.5 h-16 w-16 object-contain" />
         </a>
 
         <nav class="hidden items-center gap-8 md:flex">
