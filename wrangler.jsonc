@@ -1,0 +1,31 @@
+{
+  // Config Cloudflare Workers du portfolio (déployé automatiquement à chaque push sur main).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mon-portfolio",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+
+  // Le site statique (résultat de `npm run build`).
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Seules les requêtes /api/* passent par le code du Worker ; le reste est servi directement (gratuit).
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Limite d'envois par IP : 5 messages par minute (Cloudflare n'accepte que 10 s ou 60 s comme période).
+  "ratelimits": [
+    {
+      "name": "CONTACT_LIMITER",
+      "namespace_id": "1001",
+      "simple": { "limit": 5, "period": 60 }
+    }
+  ],
+
+  // Les variables et secrets (clé Resend, clé Turnstile, e-mail) sont réglés dans le tableau de bord
+  // Cloudflare : on ne les écrase pas au déploiement.
+  "keep_vars": true,
+
+  "observability": { "enabled": true }
+}

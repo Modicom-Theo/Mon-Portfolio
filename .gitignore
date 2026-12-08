@@ -25,4 +25,5 @@ dist-ssr
 
 # Secrets
 .env
-public/api/config.php
+.dev.vars
+.wrangler
