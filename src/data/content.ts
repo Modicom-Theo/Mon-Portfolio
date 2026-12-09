@@ -51,8 +51,19 @@ import {
   siVite,
   siGit,
   siFigma,
+  siPython,
+  siC,
+  siHtml5,
+  siCss,
+  siJavascript,
+  siPhp,
+  siMysql,
+  siGithub,
+  siCloudflare,
+  siResend,
   type SimpleIcon,
 } from "simple-icons";
+
 
 export type Tech = {
   name: string;
@@ -60,14 +71,29 @@ export type Tech = {
 };
 
 export const stack: Tech[] = [
+  { name: "Python",icon: siPython},
+  { name: "C",icon: siC},
+  { name: "HTML5",icon: siHtml5},
+  { name: "CSS3",icon: siCss},
+  { name: "JavaScript",icon: siJavascript},
   { name: "TypeScript", icon: siTypescript },
+  { name: "PHP",icon: siPhp},
+  { name: "Java", icon:siJavascript},
+
   { name: "React", icon: siReact },
-  { name: "Node.js", icon: siNodedotjs },
   { name: "Tailwind CSS", icon: siTailwindcss },
-  { name: "PostgreSQL", icon: siPostgresql },
   { name: "Vite", icon: siVite },
+
+  { name: "Node.js", icon: siNodedotjs },
+
+  { name: "PostgreSQL", icon: siPostgresql },
+  { name: "MySQL", icon: siMysql },
+
   { name: "Git", icon: siGit },
-  { name: "Figma", icon: siFigma },
+  { name: "Github", icon: siGithub },
+  { name: "Figma", icon: siFigma },  
+  { name: "Cloudflare",icon:siCloudflare},
+  { name: "Resend", icon:siResend},
 ];
 
 export const projects: Project[] = [
